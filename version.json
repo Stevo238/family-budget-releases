@@ -1,6 +1,6 @@
 {
     "url":  "https://github.com/Stevo238/family-budget-releases/releases/download/v1.29.0/FamilyBudget.exe",
-    "version":  "1.29.0",
-    "notes":  "Reports: new Export packet button - a financial review packet for the chosen range, with a summary page (headline numbers, talking points, contents) and then each report you tick on its own page. Save it as one PDF or one CSV.",
-    "sha256":  "3cb777129602e48dcfcb3e4b1026ca223de981519cdd80d381aabbcf8e77d246"
+    "version":  "1.29.1",
+    "notes":  "Security update for the part that reads pictures inside statement PDFs. Nothing else changes.",
+    "sha256":  "9fb6a4a21720ec0543a6ac63b334642e461e678d0b1c3977a8ce6362b2df0308"
 }
