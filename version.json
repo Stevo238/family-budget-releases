@@ -1,6 +1,6 @@
 {
-    "url":  "https://github.com/Stevo238/family-budget-releases/releases/download/v1.29.0/FamilyBudget.exe",
-    "version":  "1.29.2",
-    "notes":  "Security update for the part that reads pictures inside statement PDFs. Nothing else changes.",
-    "sha256":  "909dfdf3d0e1c8318f0255af6c1eb22204dc15ffd3e46aecd1b6814639509e31"
+    "url":  "https://github.com/Stevo238/family-budget-releases/releases/download/v1.29.3/FamilyBudget.exe",
+    "version":  "1.29.3",
+    "notes":  "UBS Cash Reserve moves no longer distort the Market figure on investment accounts. Balances page: a timing difference that cancels to the cent now shows as reconciled. Also delivers the 1.29.1 and 1.29.2 security updates.",
+    "sha256":  "84f1eabac694ee9e8c9e50e0dd2997c400e029a7c56f326e8cb4f626da5b72ef"
 }
