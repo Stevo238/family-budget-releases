@@ -1,6 +1,6 @@
 {
-    "url":  "https://github.com/Stevo238/family-budget-releases/releases/download/v1.29.3/FamilyBudget.exe",
-    "version":  "1.29.3",
-    "notes":  "UBS Cash Reserve moves no longer distort the Market figure on investment accounts. Balances page: a timing difference that cancels to the cent now shows as reconciled. Also delivers the 1.29.1 and 1.29.2 security updates.",
-    "sha256":  "84f1eabac694ee9e8c9e50e0dd2997c400e029a7c56f326e8cb4f626da5b72ef"
+    "url":  "https://github.com/Stevo238/family-budget-releases/releases/download/v1.30.0/FamilyBudget.exe",
+    "version":  "1.30.0",
+    "notes":  "New Holdings report: every stock and fund owned, by account and combined, read from the UBS statements. Every imported file is now kept (with an encrypted backup copy) so new features can read old statements.",
+    "sha256":  "7a0368e60c48f70ab441344ac96748acc0dc4d6b604d99a02f221ca9c5971f6a"
 }
