@@ -1,6 +1,6 @@
 {
-    "url":  "https://github.com/Stevo238/family-budget-releases/releases/download/v1.30.1/FamilyBudget.exe",
-    "version":  "1.30.1",
-    "notes":  "Holdings: UBS Cash Reserve is included, and kept statements are re-read by themselves after an update.",
-    "sha256":  "19440c593b0240598c91b5690ffc9f30f430e41939aabd96096e83f65e1a2e7b"
+    "url":  "https://github.com/Stevo238/family-budget-releases/releases/download/v1.31.0/FamilyBudget.exe",
+    "version":  "1.31.0",
+    "notes":  "Five stock reports with charts: covered calls, position history and movers, dividends by holding, mix and concentration, and gains for taxes. Kept statements are re-read by themselves after the update.",
+    "sha256":  "281f25d3779add226828319ef3435462d8d1a02a8f546aba3dddea1e38a8d83b"
 }
