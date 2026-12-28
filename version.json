@@ -1,6 +1,6 @@
 {
-    "url":  "https://github.com/Stevo238/family-budget-releases/releases/download/v1.30.0/FamilyBudget.exe",
-    "version":  "1.30.0",
-    "notes":  "New Holdings report: every stock and fund owned, by account and combined, read from the UBS statements. Every imported file is now kept (with an encrypted backup copy) so new features can read old statements.",
-    "sha256":  "7a0368e60c48f70ab441344ac96748acc0dc4d6b604d99a02f221ca9c5971f6a"
+    "url":  "https://github.com/Stevo238/family-budget-releases/releases/download/v1.30.1/FamilyBudget.exe",
+    "version":  "1.30.1",
+    "notes":  "Holdings: UBS Cash Reserve is included, and kept statements are re-read by themselves after an update.",
+    "sha256":  "19440c593b0240598c91b5690ffc9f30f430e41939aabd96096e83f65e1a2e7b"
 }
